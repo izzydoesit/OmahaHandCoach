@@ -10,4 +10,4 @@ if [ -f .nvmrc ]; then
   nvm use
 fi
 
-yarn lint
+yarn lint-staged
